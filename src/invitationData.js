@@ -35,13 +35,13 @@ export const INVITATION_DATA = {
   },
 
   // ترويسة الغلاف والظرف
-  envelopeHeader: "WE ARE GETTING MARRIED",
+  envelopeHeader: "WE ARE GETTING ENGAGED",
 
   // الاسمان بالخط الإنجليزي المائل
   scriptNames: "Farida & Mazen",
 
   // ترويسة الدعوة
-  headerTitleEn: "THE WEDDING OF OUR CHILDREN",
+  headerTitleEn: "THE ENGAGEMENT OF OUR CHILDREN",
   headerTitleAr: "حفل زفاف مبارك",
 
   // بيانات العريس
