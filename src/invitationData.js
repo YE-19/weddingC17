@@ -74,7 +74,7 @@ export const INVITATION_DATA = {
 
   // تفاصيل الموعد والوقت (العد التنازلي)
   schedule: {
-    headingEn: "THE WEDDING PARTY WILL TAKE PLACE AT:",
+    headingEn: "THE ENGAGEMENT PARTY WILL TAKE PLACE AT:",
     timeDisplay: "08:00 PM",
     dateDayName: "FRIDAY",
     dateDayNameAr: "الجمعة",
